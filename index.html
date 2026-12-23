@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8d9eb">
+  <meta name="description" content="One last little chika and a message before 2026 ends.">
+  <title>MESSSSIJJJJ before 2026 ends ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --pink: #f7a9cf;
+      --pink-deep: #d85c9b;
+      --pink-pale: #fff3f8;
+      --violet: #9b79d6;
+      --violet-deep: #7152ab;
+      --lavender: #eee5ff;
+      --ink: #59415f;
+      --muted: #8d718e;
+      --cream: #fffafc;
+      --glass: rgba(255,255,255,.72);
+      --shadow: 0 22px 65px rgba(150, 91, 146, .16);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      overflow-x: hidden;
+      color: var(--ink);
+      font-family: 'Quicksand', 'DM Sans', sans-serif;
+      background:
+        radial-gradient(ellipse at 12% 12%, rgba(255,255,255,.92), transparent 34%),
+        radial-gradient(ellipse at 86% 18%, rgba(220,199,255,.8), transparent 33%),
+        radial-gradient(ellipse at 50% 88%, rgba(255,202,227,.72), transparent 40%),
+        linear-gradient(145deg, #fce6f0 0%, #f1e8ff 48%, #fff0f6 100%);
+    }
+    button, input, textarea { font: inherit; }
+    button { -webkit-tap-highlight-color: transparent; }
+    .sky, .snow-layer, .sparkle-layer { position: fixed; inset: 0; pointer-events: none; overflow: hidden; }
+    .sky { z-index: -3; background: linear-gradient(180deg, rgba(255,255,255,.16), rgba(250,218,239,.12)); }
+    .snow-layer { z-index: 5; }
+    .sparkle-layer { z-index: -1; }
+    .snowflake {
+      position: absolute;
+      top: -35px;
+      color: rgba(255,255,255,.95);
+      text-shadow: 0 0 9px rgba(222,111,177,.48), 0 0 18px rgba(255,255,255,.9);
+      animation: snowfall linear infinite;
+      user-select: none;
+      will-change: transform;
+    }
+    @keyframes snowfall {
+      0% { transform: translate3d(0,-8vh,0) rotate(0deg); opacity: 0; }
+      10% { opacity: .95; }
+      90% { opacity: .8; }
+      100% { transform: translate3d(var(--drift),110vh,0) rotate(300deg); opacity: 0; }
+    }
+    .twinkle {
+      position: absolute;
+      color: white;
+      text-shadow: 0 0 8px #fff, 0 0 18px #d98ec4;
+      animation: twinkle 2.4s ease-in-out infinite;
+    }
+    @keyframes twinkle { 0%,100% { opacity: .25; transform: scale(.7) rotate(0); } 50% { opacity: 1; transform: scale(1.25) rotate(25deg); } }
+    .wrap { width: min(100% - 30px, 980px); margin: 0 auto; }
+    .top-note { text-align: center; padding: 20px 10px 0; color: #a16b99; font-size: .76rem; letter-spacing: .15em; text-transform: uppercase; font-weight: 700; }
+    .hero { min-height: 92vh; display: grid; place-items: center; padding: 46px 0 60px; position: relative; }
+    .hero-card {
+      width: min(100%, 800px);
+      padding: clamp(30px, 6vw, 64px) clamp(20px, 6vw, 66px);
+      position: relative;
+      text-align: center;
+      border: 1px solid rgba(255,255,255,.92);
+      border-radius: 34px;
+      background: linear-gradient(145deg, rgba(255,255,255,.82), rgba(255,244,250,.68));
+      box-shadow: var(--shadow), inset 0 0 35px rgba(255,255,255,.7);
+      backdrop-filter: blur(14px);
+      overflow: hidden;
+    }
+    .hero-card::before, .hero-card::after { content: '♡'; position: absolute; font-family: Georgia,serif; color: rgba(222,117,174,.25); font-size: 7rem; }
+    .hero-card::before { left: 14px; top: 10px; transform: rotate(-18deg); }
+    .hero-card::after { right: 20px; bottom: 0; transform: rotate(15deg); }
+    .bow { font-size: 2.3rem; filter: drop-shadow(0 4px 5px rgba(177,103,164,.18)); animation: bob 3s ease-in-out infinite; }
+    @keyframes bob { 50% { transform: translateY(-7px) rotate(4deg); } }
+    .kicker { color: var(--pink-deep); font-weight: 700; letter-spacing: .23em; font-size: .72rem; text-transform: uppercase; }
+    h1 { margin: 14px 0 10px; font: 700 clamp(2.8rem, 9vw, 6.4rem)/.98 'Playfair Display', Georgia, serif; letter-spacing: -.055em; color: #bd639f; text-shadow: 0 3px 0 white, 0 10px 28px rgba(190,105,165,.18); }
+    h1 span { display: block; font: italic 600 clamp(1.3rem, 4vw, 2.35rem)/1.35 'Playfair Display', Georgia, serif; letter-spacing: .01em; color: var(--violet); }
+    .hero-copy { max-width: 560px; margin: 22px auto 27px; font-size: clamp(.98rem, 2.2vw, 1.1rem); line-height: 1.9; color: #806582; }
+    .pill { display: inline-flex; align-items: center; gap: 8px; padding: 9px 15px; margin-bottom: 21px; color: #9865a5; background: rgba(238,226,255,.78); border: 1px solid rgba(255,255,255,.9); border-radius: 999px; font-size: .78rem; font-weight: 700; }
+    .cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      min-height: 54px; padding: 15px 25px; border: 0; border-radius: 999px;
+      color: white; font-weight: 700; font-size: .9rem; letter-spacing: .025em;
+      background: linear-gradient(100deg, #e783b6, #a98ae4 88%);
+      box-shadow: 0 10px 25px rgba(184,108,175,.28), inset 0 1px 0 rgba(255,255,255,.48);
+      cursor: pointer; transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .cta:hover { transform: translateY(-3px); box-shadow: 0 15px 30px rgba(184,108,175,.36); }
+    .cta:focus-visible, .text-button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid #9b79d6; outline-offset: 3px; }
+    .tiny-hint { color: #a989a7; font-size: .76rem; margin-top: 15px; }
+    .section { padding: 32px 0 70px; scroll-margin-top: 20px; }
+    .section-heading { text-align: center; margin: 0 auto 26px; }
+    .section-heading .eyebrow { color: var(--pink-deep); font-size: .72rem; font-weight: 700; letter-spacing: .19em; text-transform: uppercase; }
+    h2 { margin: 8px 0 8px; color: #9d6aa9; font: 700 clamp(2rem, 5vw, 3.4rem)/1.1 'Playfair Display', Georgia, serif; }
+    .section-heading p { margin: 0 auto; max-width: 600px; color: #8d718e; line-height: 1.8; }
+    .letter-card { max-width: 790px; margin: 0 auto; padding: clamp(25px, 5vw, 49px); border-radius: 28px; background: var(--glass); border: 1px solid white; box-shadow: var(--shadow); position: relative; }
+    .letter-card::before { content: '✧'; position: absolute; top: 18px; right: 25px; color: #d58fbd; font-size: 2rem; }
+    .letter-top { display: flex; gap: 10px; align-items: center; color: #c16eaa; font-size: .76rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; }
+    .letter-card p { margin: 18px 0; color: #725b78; font-size: 1.02rem; line-height: 2; }
+    .letter-card strong { color: #bd639f; }
+    .signoff { font: italic 600 1.5rem 'Playfair Display', Georgia, serif !important; color: #9b79d6 !important; text-align: right; }
+    .interactive-card { max-width: 790px; margin: 0 auto; padding: clamp(23px, 5vw, 43px); border-radius: 28px; background: rgba(255,255,255,.78); border: 1px solid white; box-shadow: var(--shadow); }
+    .field-label { display: block; margin: 19px 0 8px; color: #966a9e; font-weight: 700; font-size: .9rem; }
+    .text-input, textarea { width: 100%; border: 1px solid #ead5ea; border-radius: 16px; padding: 14px 16px; background: rgba(255,250,253,.92); color: #644b68; box-shadow: inset 0 2px 8px rgba(170,119,163,.05); }
+    .text-input::placeholder, textarea::placeholder { color: #b89eb8; }
+    textarea { min-height: 155px; resize: vertical; line-height: 1.7; }
+    .upload-box { padding: 20px; border: 1.5px dashed #d5b3df; border-radius: 18px; background: linear-gradient(120deg, rgba(255,241,248,.75), rgba(242,235,255,.7)); }
+    .upload-title { color: #926ca6; font-weight: 700; margin-bottom: 5px; }
+    .upload-help { color: #a088a5; font-size: .8rem; line-height: 1.6; margin-bottom: 13px; }
+    input[type=file] { display: block; max-width: 100%; color: #8d7193; font-size: .82rem; }
+    .preview-wrap { display: none; margin-top: 15px; position: relative; width: fit-content; max-width: 100%; padding: 8px; border-radius: 17px; background: white; box-shadow: 0 8px 25px rgba(130,91,150,.16); }
+    .preview-wrap img { display: block; max-width: min(100%, 310px); max-height: 300px; border-radius: 11px; object-fit: cover; }
+    .remove-photo { margin-top: 9px; background: transparent; border: 0; color: #ad6499; font-weight: 700; cursor: pointer; text-decoration: underline; }
+    .notice { margin: 17px 0 0; padding: 12px 14px; border-radius: 13px; background: #f4edff; color: #826b9a; font-size: .78rem; line-height: 1.65; }
+    .send-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 25px; }
+    .text-button { border: 1px solid #ddc7e7; color: #9469a5; background: white; padding: 13px 20px; border-radius: 999px; cursor: pointer; font-weight: 700; }
+    .finale { display: none; max-width: 850px; margin: 0 auto; padding: 28px 20px 55px; text-align: center; position: relative; }
+    .finale.show { display: block; animation: popIn .8s both; }
+    @keyframes popIn { from { opacity: 0; transform: translateY(24px) scale(.97); } to { opacity: 1; transform: translateY(0) scale(1); } }
+    .finale-card { position: relative; overflow: hidden; padding: clamp(26px, 5vw, 48px); border-radius: 30px; border: 1px solid white; background: linear-gradient(145deg, rgba(255,255,255,.88), rgba(249,237,255,.9)); box-shadow: 0 18px 55px rgba(155,106,181,.2); }
+    .fireworks { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+    .burst { position: absolute; width: 6px; height: 6px; border-radius: 50%; animation: firework 1.7s ease-out forwards; box-shadow: 0 0 7px currentColor, 0 0 14px currentColor; }
+    @keyframes firework { 0% { transform: translate(0,0) scale(.2); opacity: 0; } 12% { opacity: 1; } 100% { transform: translate(var(--x), var(--y)) scale(0); opacity: 0; } }
+    .finale h2 { position: relative; margin-top: 5px; color: #b96ba6; }
+    .finale-quote { max-width: 650px; position: relative; margin: 19px auto; color: #765c82; font: italic 600 clamp(1.25rem, 3.7vw, 2rem)/1.55 'Playfair Display', Georgia, serif; }
+    .puppy-row { position: relative; display: flex; align-items: center; justify-content: center; gap: 13px; margin: 22px auto 7px; }
+    .puppy { width: 100px; height: 102px; display: grid; place-items: center; border-radius: 27px 27px 35px 35px; background: linear-gradient(145deg, #fff, #f9eaf5); border: 1px solid white; box-shadow: 0 9px 25px rgba(174,115,167,.17); font-size: 3.5rem; position: relative; transform: rotate(-5deg); }
+    .puppy::after { content: '♡'; position: absolute; right: -7px; top: -12px; color: #df8abd; font-size: 1.5rem; animation: twinkle 1.8s infinite; }
+    .puppy-note { max-width: 350px; text-align: left; color: #8a6a96; font-size: .84rem; line-height: 1.7; }
+    .submitted-note { display: none; position: relative; margin: 22px auto 0; max-width: 590px; padding: 18px; text-align: left; border-radius: 17px; background: rgba(255,255,255,.75); border: 1px dashed #d7b6df; color: #765d7d; line-height: 1.7; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .submitted-note.show { display: block; }
+    .download-row { position: relative; margin-top: 20px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+    .foot { padding: 18px 10px 35px; text-align: center; color: #a182a4; font-size: .74rem; line-height: 1.8; }
+    .heart-float { position: fixed; z-index: 6; pointer-events: none; color: #df8abc; animation: heartRise 1.2s ease-out forwards; text-shadow: 0 0 9px white; }
+    @keyframes heartRise { to { transform: translateY(-95px) scale(1.5) rotate(25deg); opacity: 0; } }
+    @media (max-width: 600px) {
+      .hero { min-height: 90svh; padding-top: 35px; }
+      .hero-card { border-radius: 26px; }
+      .hero-card::before, .hero-card::after { font-size: 4.5rem; }
+      .top-note { font-size: .62rem; letter-spacing: .1em; }
+      .letter-card p { font-size: .94rem; }
+      .puppy-row { flex-direction: column; }
+      .puppy-note { text-align: center; }
+      .cta { width: 100%; max-width: 360px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sky" aria-hidden="true"></div>
+  <div class="sparkle-layer" id="sparkleLayer" aria-hidden="true"></div>
+  <div class="snow-layer" id="snowLayer" aria-hidden="true"></div>
+
+  <div class="top-note">✦ a tiny end-of-year love note ✦</div>
+
+  <header class="hero wrap">
+    <div class="hero-card">
+      <div class="bow" aria-hidden="true">🎀</div>
+      <div class="pill">✦ &nbsp; ONE LAST LITTLE CHIKA BEFORE THE YEAR ENDS</div>
+      <p class="kicker">before the year says goodbye...</p>
+      <h1>MESSSSIJJJJ <span>before 2026 ends ♡</span></h1>
+      <p class="hero-copy">A little space for the people who made this year funnier, louder, sweeter, and very much unserious. You know who you are. mwhehehe.</p>
+      <button class="cta" id="welcomeBtn" type="button">TAAAP IT AND SPILL ME CHIKAZ CHAROT <span aria-hidden="true">💌</span></button>
+      <div class="tiny-hint">pssst... yes, this is your sign to leave a chika.</div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="section" id="thankYouSection">
+      <div class="section-heading">
+        <div class="eyebrow">a note from me to you</div>
+        <h2>Before we enter 2027... ♡</h2>
+        <p>Just a tiny appreciation post for everyone who crossed paths with me this year.</p>
+      </div>
+      <article class="letter-card">
+        <div class="letter-top">💗 &nbsp; to my 2026 people</div>
+        <p>Thank you for being part of my <strong>2026 life roads</strong> lollll. Whether I met you through <strong>university, the No Snitching Gang, House Arrest, or workkk</strong> — tenchuuu for being such a good sport through all these years.</p>
+        <p>Thank you for the random chikas, the reklamos, the laughter, the little adventures, and even the moments nga nag-share ta og kasakit og ulo. And of course, a lot of <strong>mukbang season</strong> because apparently that's one of our love languages. 😭</p>
+        <p>Life gets busy and everyone has their own roads to take, but I'm genuinely glad our paths crossed. Thanks for making ordinary days feel like stories worth remembering.</p>
+        <p><strong>Until 2027 — sana lezgaurrr!</strong> More laag, more chika, more good food, more chances to laugh until our stomachs hurt. Please stay safe, take care of yourselves, and let's keep being each other's crazy little support system.</p>
+        <p class="signoff">tenchuuu always, mwhehehe ♡</p>
+      </article>
+    </section>
+
+    <section class="section" id="messageSection">
+      <div class="section-heading">
+        <div class="eyebrow">your turn, bestie</div>
+        <h2>Leave me a little something 🎀</h2>
+        <p>Optional photo, random message, advice, chika, or just a greeting. No pressure — be as unserious or as sincere as you want.</p>
+      </div>
+      <form class="interactive-card" id="memoryForm">
+        <label class="field-label" for="senderName">What's your name? (optional)</label>
+        <input class="text-input" id="senderName" name="senderName" maxlength="60" placeholder="Your name / nickname...">
+
+        <label class="field-label" for="photoInput">THIZ IZ OPTIONAL: favorite photo of us this 2026 📸</label>
+        <div class="upload-box">
+          <div class="upload-title">Add your fave photo, if you have one ♡</div>
+          <div class="upload-help">Choose one photo from your device. It will preview here on your screen — no account or upload needed.</div>
+          <input id="photoInput" name="photo" type="file" accept="image/*">
+          <div class="preview-wrap" id="previewWrap">
+            <img id="photoPreview" alt="Your selected memory preview">
+            <button class="remove-photo" id="removePhoto" type="button">Remove photo</button>
+          </div>
+        </div>
+
+        <label class="field-label" for="messageText">Spill the chika / leave your message 💬</label>
+        <textarea id="messageText" name="message" maxlength="1500" placeholder="Dear me, here's my chika before 2026 ends... mwhehehe" required></textarea>
+
+        <div class="notice">♡ Tiny tech note: this is a free static website, so the message and photo are not automatically sent to the website owner or saved online. After pressing send, you can copy or download your note to share it with me.</div>
+        <div class="send-row">
+          <button class="cta" type="submit">SEND MY CHIKAAAA 💌</button>
+          <button class="text-button" type="reset" id="resetBtn">Clear my message</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="finale" id="finaleSection" aria-live="polite">
+      <div class="finale-card">
+        <div class="fireworks" id="fireworks" aria-hidden="true"></div>
+        <div class="kicker">a little wish for your next chapter</div>
+        <h2>HELLO, 2027! ✨</h2>
+        <p class="finale-quote">“Hopeeeee masarap ang ulam mo everyday this 2027, and may good health ka always. Keep being saur unique, pretty, cool, and unapologetically YOU.”</p>
+        <div class="puppy-row">
+          <div class="puppy" aria-label="A cute little dog mascot">🐶</div>
+          <p class="puppy-note"><strong>From your tiny New Year sidekick:</strong><br>May this year be kinder to you. I hope you get peaceful days, genuine people, unexpected blessings, and enough money for all the food you want. Keep laughing, keep growing, and please never lose your sparkle. See you in 2027, bestie! 💗</p>
+        </div>
+        <div class="submitted-note" id="submittedNote"></div>
+        <div class="download-row">
+          <button class="text-button" id="copyNoteBtn" type="button">Copy my message ♡</button>
+          <button class="text-button" id="downloadNoteBtn" type="button">Download my note ↓</button>
+          <button class="text-button" id="againBtn" type="button">Replay fireworks ✨</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot wrap">made with love, laughter & a little chika ♡<br>see you on the other side of 2026 — mwhehehe!</footer>
+
+  <script>
+    (function () {
+      const snowLayer = document.getElementById('snowLayer');
+      const sparkleLayer = document.getElementById('sparkleLayer');
+      const welcomeBtn = document.getElementById('welcomeBtn');
+      const messageSection = document.getElementById('messageSection');
+      const form = document.getElementById('memoryForm');
+      const photoInput = document.getElementById('photoInput');
+      const photoPreview = document.getElementById('photoPreview');
+      const previewWrap = document.getElementById('previewWrap');
+      const messageText = document.getElementById('messageText');
+      const senderName = document.getElementById('senderName');
+      const finale = document.getElementById('finaleSection');
+      const fireworks = document.getElementById('fireworks');
+      const submittedNote = document.getElementById('submittedNote');
+      let photoUrl = null;
+      let finalMessage = '';
+
+      // Gentle falling pink snow and tiny hearts.
+      const snowSymbols = ['❄', '✧', '♡', '✦', '❅'];
+      for (let i = 0; i < 48; i++) {
+        const flake = document.createElement('span');
+        flake.className = 'snowflake';
+        flake.textContent = snowSymbols[Math.floor(Math.random() * snowSymbols.length)];
+        flake.style.left = Math.random() * 100 + 'vw';
+        flake.style.fontSize = (10 + Math.random() * 13) + 'px';
+        flake.style.animationDuration = (9 + Math.random() * 14) + 's';
+        flake.style.animationDelay = (-Math.random() * 20) + 's';
+        flake.style.setProperty('--drift', (Math.random() * 130 - 65) + 'px');
+        flake.style.color = Math.random() > .45 ? 'rgba(232,135,190,.8)' : 'rgba(255,255,255,.95)';
+        snowLayer.appendChild(flake);
+      }
+      for (let i = 0; i < 32; i++) {
+        const star = document.createElement('span');
+        star.className = 'twinkle';
+        star.textContent = Math.random() > .5 ? '✧' : '·';
+        star.style.left = Math.random() * 100 + 'vw';
+        star.style.top = Math.random() * 100 + 'vh';
+        star.style.fontSize = (10 + Math.random() * 13) + 'px';
+        star.style.animationDelay = (Math.random() * 3) + 's';
+        sparkleLayer.appendChild(star);
+      }
+
+      welcomeBtn.addEventListener('click', () => {
+        document.getElementById('thankYouSection').scrollIntoView({ behavior: 'smooth' });
+        heartPop(welcomeBtn);
+      });
+
+      function heartPop(origin) {
+        const rect = origin.getBoundingClientRect();
+        for (let i = 0; i < 9; i++) {
+          const heart = document.createElement('span');
+          heart.className = 'heart-float';
+          heart.textContent = ['♡', '💗', '✦'][i % 3];
+          heart.style.left = (rect.left + rect.width / 2 + (Math.random() * 100 - 50)) + 'px';
+          heart.style.top = (rect.top + window.scrollY + 5) + 'px';
+          heart.style.fontSize = (14 + Math.random() * 13) + 'px';
+          document.body.appendChild(heart);
+          setTimeout(() => heart.remove(), 1300);
+        }
+      }
+
+      photoInput.addEventListener('change', () => {
+        const file = photoInput.files && photoInput.files[0];
+        if (!file) return;
+        if (!file.type.startsWith('image/')) {
+          alert('Please choose an image file.');
+          photoInput.value = '';
+          return;
+        }
+        if (photoUrl) URL.revokeObjectURL(photoUrl);
+        photoUrl = URL.createObjectURL(file);
+        photoPreview.src = photoUrl;
+        previewWrap.style.display = 'block';
+      });
+
+      document.getElementById('removePhoto').addEventListener('click', () => {
+        photoInput.value = '';
+        if (photoUrl) URL.revokeObjectURL(photoUrl);
+        photoUrl = null;
+        photoPreview.removeAttribute('src');
+        previewWrap.style.display = 'none';
+      });
+
+      function launchFireworks() {
+        fireworks.innerHTML = '';
+        const colors = ['#f28fbd', '#c49af3', '#ffd4e8', '#a98ae4', '#ffffff', '#eaa7d1'];
+        const positions = [
+          [15, 24], [82, 21], [50, 12], [28, 58], [73, 62], [48, 78], [8, 70], [91, 47]
+        ];
+        positions.forEach(([x, y], index) => {
+          for (let i = 0; i < 22; i++) {
+            const bit = document.createElement('i');
+            bit.className = 'burst';
+            const angle = (Math.PI * 2 * i) / 22;
+            const distance = 35 + Math.random() * 62;
+            bit.style.left = x + '%';
+            bit.style.top = y + '%';
+            bit.style.color = colors[(i + index) % colors.length];
+            bit.style.background = colors[(i + index) % colors.length];
+            bit.style.setProperty('--x', Math.cos(angle) * distance + 'px');
+            bit.style.setProperty('--y', Math.sin(angle) * distance + 'px');
+            bit.style.animationDelay = (Math.random() * .35) + 's';
+            fireworks.appendChild(bit);
+          }
+        });
+      }
+
+      form.addEventListener('submit', (event) => {
+        event.preventDefault();
+        const msg = messageText.value.trim();
+        if (!msg) {
+          messageText.focus();
+          return;
+        }
+        const name = senderName.value.trim();
+        finalMessage = (name ? name + ' says:\n\n' : '') + msg;
+        submittedNote.textContent = finalMessage;
+        submittedNote.classList.add('show');
+        finale.classList.add('show');
+        launchFireworks();
+        finale.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        heartPop(form.querySelector('button[type="submit"]'));
+      });
+
+      document.getElementById('againBtn').addEventListener('click', launchFireworks);
+
+      document.getElementById('copyNoteBtn').addEventListener('click', async () => {
+        if (!finalMessage) return;
+        try {
+          await navigator.clipboard.writeText(finalMessage);
+          document.getElementById('copyNoteBtn').textContent = 'Copied! Tenchuuu ♡';
+        } catch (err) {
+          const temp = document.createElement('textarea');
+          temp.value = finalMessage;
+          document.body.appendChild(temp);
+          temp.select();
+          document.execCommand('copy');
+          temp.remove();
+          document.getElementById('copyNoteBtn').textContent = 'Copied! Tenchuuu ♡';
+        }
+      });
+
+      document.getElementById('downloadNoteBtn').addEventListener('click', () => {
+        if (!finalMessage) return;
+        const content = 'MESSSSIJJJJ before 2026 ends ♡\n\n' + finalMessage + '\n\nSee you in 2027!';
+        const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'my-message-before-2026-ends.txt';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+      });
+
+      form.addEventListener('reset', () => {
+        setTimeout(() => {
+          if (photoUrl) URL.revokeObjectURL(photoUrl);
+          photoUrl = null;
+          photoPreview.removeAttribute('src');
+          previewWrap.style.display = 'none';
+          finale.classList.remove('show');
+          submittedNote.classList.remove('show');
+          finalMessage = '';
+        }, 0);
+      });
+    })();
+  </script>
+</body>
+</html>
